@@ -9,7 +9,7 @@ This page only holds the downloads. Once installed, Bai updates itself.
 Get the newest version from [Releases](https://github.com/zerdnem/bai-releases/releases/latest):
 
 - **Windows:** `jarvis-windows-x64.zip`
-- **Mac (Apple Silicon):** `jarvis-macos-arm64.dmg`
+- **Mac:** not yet; coming later.
 
 ## Install on Windows
 
@@ -18,13 +18,6 @@ Get the newest version from [Releases](https://github.com/zerdnem/bai-releases/r
 3. Open the folder and double-click `jarvis.exe`.
 4. Windows may show **"Windows protected your PC"**. Bai isn't signed yet, so Windows doesn't know it. Click **More info**, then **Run anyway**. You only do this once.
 5. Bai opens a setup screen and downloads its voice. Then say "Hey Jarvis".
-
-## Install on a Mac
-
-1. Download `jarvis-macos-arm64.dmg` and open it.
-2. Drag **Bai** into **Applications**.
-3. Open Bai. The first time, macOS says it can't be opened. Go to **System Settings › Privacy & Security**, scroll down, and click **Open Anyway**. You only do this once.
-4. Allow the microphone when asked.
 
 ## Updates
 
